@@ -3,7 +3,7 @@
     "Tranco (https://tranco-list.eu): domain ranks, used with attribution; licence not stated by its maintainers",
     "Wikimedia Analytics API (https://wikimedia.org/api/rest_v1/): English Wikipedia pageviews, CC0 1.0"
   ],
-  "generated_at": "2026-12-14T21:02:03Z",
+  "generated_at": "2026-12-21T11:57:08Z",
   "method_version": 4,
   "popular": [
     {
@@ -22,250 +22,251 @@
       "id": "wordle",
       "rank": 3,
       "reason": "score",
-      "score": 0.9546
+      "score": 0.9513
     },
     {
       "id": "nyt-connections",
       "rank": 4,
       "reason": "score",
-      "score": 0.9546
+      "score": 0.9513
     },
     {
       "id": "keyword",
       "rank": 5,
       "reason": "score",
-      "score": 0.8636
+      "score": 0.8612
     },
     {
       "id": "quordle",
       "rank": 6,
       "reason": "score",
-      "score": 0.8183
+      "score": 0.8181
     },
     {
       "id": "octordle",
       "rank": 7,
       "reason": "score",
-      "score": 0.8183
+      "score": 0.8181
     },
     {
       "id": "dordle",
       "rank": 8,
       "reason": "score",
-      "score": 0.8122
+      "score": 0.8124
     },
     {
       "id": "bracket-city",
       "rank": 9,
       "reason": "score",
-      "score": 0.7702
+      "score": 0.7694
     },
     {
       "id": "krillion",
       "rank": 10,
       "reason": "score",
-      "score": 0.6255
+      "score": 0.6704
     },
     {
       "id": "phrazle",
       "rank": 11,
       "reason": "score",
-      "score": 0.6065
+      "score": 0.6057
     },
     {
       "id": "cinematrix",
       "rank": 12,
       "reason": "score",
-      "score": 0.5984
+      "score": 0.5978
     }
   ],
   "schema_version": 1,
   "scores": {
     "absurdle": {
       "history": [
+        0.3366,
         0.3382,
         0.3385,
         0.3387,
         0.3371,
         0.3334,
         0.3356,
-        0.3352,
-        0.3316
+        0.3352
       ],
-      "popularity": 0.3366,
-      "tranco_rank": 116603,
-      "trend": -0.0015,
-      "wiki_views_7d": 396
+      "popularity": 0.337,
+      "tranco_rank": 113166,
+      "trend": -0.001,
+      "wiki_views_7d": 330
     },
     "actorle": {
       "history": [
+        0.1612,
         0.1601,
         0.1582,
         0.1567,
         0.1562,
         0.1523,
         0.1488,
-        0.1449,
-        0.1404
+        0.1449
       ],
-      "popularity": 0.1612,
-      "tranco_rank": 595394,
-      "trend": 0.0034,
+      "popularity": 0.1603,
+      "tranco_rank": 600858,
+      "trend": 0.0013,
       "wiki_views_7d": null
     },
     "angle": {
       "history": [
+        0.181,
         0.1832,
         0.1831,
         0.1831,
         0.1817,
         0.1733,
         0.1648,
-        0.1563,
-        0.1484
+        0.1563
       ],
-      "popularity": 0.181,
-      "tranco_rank": 484952,
-      "trend": -0.0018,
+      "popularity": 0.1763,
+      "tranco_rank": 508735,
+      "trend": -0.0063,
       "wiki_views_7d": null
     },
     "antiwordle": {
       "history": [
+        0.0644,
         0.0644,
         0.0633,
         0.0643,
         0.0646,
         0.0658,
         0.0654,
-        0.0659,
-        0.0664
+        0.0659
       ],
-      "popularity": 0.0644,
-      "tranco_rank": 1621981,
-      "trend": 0.0003,
+      "popularity": 0.0642,
+      "tranco_rank": 1626406,
+      "trend": 0.0001,
       "wiki_views_7d": null
     },
     "artle": {
       "history": [
+        0.5298,
         0.53,
         0.5313,
         0.5301,
         0.529,
         0.5282,
         0.5285,
-        0.5265,
-        0.5249
+        0.5265
       ],
-      "popularity": 0.5298,
-      "tranco_rank": 13064,
-      "trend": -0.0003,
+      "popularity": 0.5311,
+      "tranco_rank": 12889,
+      "trend": 0.0008,
       "wiki_views_7d": null
     },
     "bandle": {
       "history": [
+        0.2673,
         0.2676,
         0.2663,
         0.2658,
         0.2641,
         0.2708,
         0.2796,
-        0.2879,
-        0.2969
+        0.2879
       ],
-      "popularity": 0.2673,
-      "tranco_rank": 198298,
-      "trend": 0.0013,
+      "popularity": 0.2668,
+      "tranco_rank": 199216,
+      "trend": 0.0,
       "wiki_views_7d": null
     },
     "betweenle": {
       "history": [
+        0.1796,
         0.179,
         0.1777,
         0.177,
         0.1764,
         0.1726,
         0.1696,
-        0.1674,
-        0.1653
+        0.1674
       ],
-      "popularity": 0.1796,
-      "tranco_rank": 492062,
-      "trend": 0.0021,
+      "popularity": 0.178,
+      "tranco_rank": 500273,
+      "trend": -0.0003,
       "wiki_views_7d": null
     },
     "blossom": {
       "history": [
+        0.8183,
         0.8197,
         0.8211,
         0.8208,
         0.8204,
         0.8198,
         0.8202,
-        0.8202,
-        0.8196
+        0.8202
       ],
-      "popularity": 0.8183,
-      "tranco_rank": 657,
-      "trend": -0.0022,
+      "popularity": 0.8181,
+      "tranco_rank": 658,
+      "trend": -0.0019,
       "wiki_views_7d": null
     },
     "box-office-game": {
       "history": [
+        0.0639,
         0.0638,
         0.0627,
         0.0637,
         0.0641,
         0.0639,
         0.063,
-        0.0637,
-        0.0641
+        0.0637
       ],
-      "popularity": 0.0639,
-      "tranco_rank": 1631449,
-      "trend": 0.0003,
+      "popularity": 0.0636,
+      "tranco_rank": 1636599,
+      "trend": 0.0001,
       "wiki_views_7d": null
     },
     "bracket-city": {
       "history": [
+        0.7702,
         0.7714,
         0.7723,
         0.7721,
         0.7725,
         0.7733,
         0.7731,
-        0.7726,
-        0.7732
+        0.7726
       ],
-      "popularity": 0.7702,
-      "tranco_rank": 1081,
-      "trend": -0.0019,
+      "popularity": 0.7694,
+      "tranco_rank": 1091,
+      "trend": -0.0021,
       "wiki_views_7d": null
     },
     "catfishing": {
       "history": [
+        0.2228,
         0.2225,
         0.2223,
         0.221
       ],
-      "popularity": 0.2228,
-      "tranco_rank": 314212,
-      "trend": 0.0009,
+      "popularity": 0.2202,
+      "tranco_rank": 323009,
+      "trend": -0.002,
       "wiki_views_7d": null
     },
     "cemantix": {
       "history": [
+        0.2943,
         0.2942,
         0.2942,
         0.2933,
         0.294,
         0.2925,
         0.2914,
-        0.2904,
         0.2904
       ],
-      "popularity": 0.2943,
-      "tranco_rank": 149914,
-      "trend": 0.0004,
+      "popularity": 0.2933,
+      "tranco_rank": 151474,
+      "trend": -0.0007,
       "wiki_views_7d": null
     },
     "chessguessr": {
@@ -302,18 +303,18 @@
     },
     "chronophoto": {
       "history": [
+        0.1715,
         0.1729,
         0.1722,
         0.1704,
         0.167,
         0.1592,
         0.156,
-        0.154,
-        0.1544
+        0.154
       ],
-      "popularity": 0.1715,
-      "tranco_rank": 535136,
-      "trend": 0.0009,
+      "popularity": 0.1691,
+      "tranco_rank": 548453,
+      "trend": -0.0027,
       "wiki_views_7d": null
     },
     "cine2nerdle": {
@@ -323,125 +324,125 @@
         0.0,
         0.0,
         0.0,
+        0.0,
         0.0202,
-        0.0364,
-        0.0522
+        0.0364
       ],
       "popularity": 0.0,
-      "tranco_rank": 3480168,
+      "tranco_rank": 3887145,
       "trend": 0.0,
       "wiki_views_7d": null
     },
     "cinematrix": {
       "history": [
+        0.5984,
         0.598,
         0.5976,
         0.5986,
         0.5995,
         0.5993,
         0.5995,
-        0.599,
         0.599
       ],
-      "popularity": 0.5984,
-      "tranco_rank": 6414,
-      "trend": -0.0,
+      "popularity": 0.5978,
+      "tranco_rank": 6454,
+      "trend": -0.0003,
       "wiki_views_7d": null
     },
     "clues-by-sam": {
       "history": [
+        0.3708,
         0.3707,
         0.3702,
         0.3696,
         0.3689,
         0.3676,
         0.3666,
-        0.3661,
-        0.3656
+        0.3661
       ],
-      "popularity": 0.3708,
-      "tranco_rank": 67827,
-      "trend": 0.001,
+      "popularity": 0.3701,
+      "tranco_rank": 68297,
+      "trend": -0.0002,
       "wiki_views_7d": null
     },
     "colorfle": {
       "history": [
+        0.1602,
         0.1601,
         0.1586,
         0.1569,
         0.1564,
         0.1523,
         0.1482,
-        0.1447,
-        0.1402
+        0.1447
       ],
-      "popularity": 0.1602,
-      "tranco_rank": 601389,
-      "trend": 0.0022,
+      "popularity": 0.1591,
+      "tranco_rank": 608145,
+      "trend": 0.0001,
       "wiki_views_7d": null
     },
     "conexo": {
       "history": [
+        0.2736,
         0.275,
         0.2758,
         0.2775,
         0.2784,
         0.2769,
         0.2756,
-        0.2753,
-        0.275
+        0.2753
       ],
-      "popularity": 0.2736,
-      "tranco_rank": 185746,
-      "trend": -0.0031,
+      "popularity": 0.2717,
+      "tranco_rank": 189470,
+      "trend": -0.0038,
       "wiki_views_7d": null
     },
     "contexto": {
       "history": [
+        0.3776,
         0.3774,
         0.3769,
         0.3764,
         0.3749,
         0.3628,
         0.3448,
-        0.3283,
-        0.3116
+        0.3283
       ],
-      "popularity": 0.3776,
-      "tranco_rank": 63204,
-      "trend": 0.0012,
+      "popularity": 0.3768,
+      "tranco_rank": 63742,
+      "trend": -0.0003,
       "wiki_views_7d": null
     },
     "costcodle": {
       "history": [
+        0.1973,
         0.1913,
         0.1828,
         0.1737,
         0.1602,
         0.1478,
         0.1295,
-        0.1098,
-        0.092
+        0.1098
       ],
-      "popularity": 0.1973,
-      "tranco_rank": 409387,
-      "trend": 0.0203,
+      "popularity": 0.1941,
+      "tranco_rank": 423173,
+      "trend": 0.0078,
       "wiki_views_7d": null
     },
     "countryle": {
       "history": [
+        0.1612,
         0.1611,
         0.1601,
         0.1583,
         0.1577,
         0.1406,
         0.1172,
-        0.0991,
-        0.0766
+        0.0991
       ],
-      "popularity": 0.1612,
-      "tranco_rank": 595317,
-      "trend": 0.0019,
+      "popularity": 0.1616,
+      "tranco_rank": 592840,
+      "trend": 0.0014,
       "wiki_views_7d": null
     },
     "crossover-grid": {
@@ -478,83 +479,86 @@
     },
     "cutle": {
       "history": [
+        0.0166,
         0.0288,
         0.0468,
         0.0599
       ],
-      "popularity": 0.0166,
-      "tranco_rank": 2663352,
-      "trend": -0.0286,
+      "popularity": 0.0194,
+      "tranco_rank": 2585144,
+      "trend": -0.0186,
       "wiki_views_7d": null
     },
     "daily-dozen-trivia": {
       "history": [
+        0.1936,
         0.1938,
         0.1932,
         0.1933,
         0.1926,
         0.1896,
         0.1868,
-        0.1851,
-        0.1848
+        0.1851
       ],
-      "popularity": 0.1936,
-      "tranco_rank": 425427,
-      "trend": 0.0004,
+      "popularity": 0.191,
+      "tranco_rank": 436919,
+      "trend": -0.0025,
       "wiki_views_7d": null
     },
     "daily-orbs": {
       "history": [
+        0.3144,
         0.3057,
         0.2955,
         0.2813
       ],
-      "popularity": 0.3144,
-      "tranco_rank": 121694,
-      "trend": 0.0202,
+      "popularity": 0.318,
+      "tranco_rank": 117217,
+      "trend": 0.0188,
       "wiki_views_7d": null
     },
     "disorderly": {
       "history": [
+        0.0564,
         0.0404,
         0.0223,
         0.0082
       ],
-      "popularity": 0.0564,
-      "tranco_rank": 1763658,
-      "trend": 0.0328,
+      "popularity": 0.0591,
+      "tranco_rank": 1714229,
+      "trend": 0.0273,
       "wiki_views_7d": null
     },
     "dordle": {
       "history": [
+        0.8122,
         0.813,
         0.8125,
         0.8112,
         0.81,
         0.8094,
         0.809,
-        0.8081,
         0.8081
       ],
-      "popularity": 0.8122,
-      "tranco_rank": 700,
-      "trend": 0.0005,
+      "popularity": 0.8124,
+      "tranco_rank": 698,
+      "trend": 0.0002,
       "wiki_views_7d": null
     },
     "dotadle": {
       "history": [
+        0.151,
         0.1477,
         0.1245,
         0.1121,
         0.1053,
         0.1145,
         0.132,
-        0.1527,
-        0.1639
+        0.1527
       ],
-      "popularity": 0.151,
-      "tranco_rank": 661357,
-      "trend": 0.0286,
+      "popularity": 0.1315,
+      "tranco_rank": 809290,
+      "trend": -0.0023,
       "wiki_views_7d": null
     },
     "dungleon": {
@@ -575,182 +579,183 @@
     },
     "emovi": {
       "history": [
+        0.4408,
         0.4413,
         0.4427,
         0.4411,
         0.4403,
         0.4358,
         0.4299,
-        0.4247,
-        0.4202
+        0.4247
       ],
-      "popularity": 0.4408,
-      "tranco_rank": 32855,
-      "trend": -0.0005,
+      "popularity": 0.4389,
+      "tranco_rank": 33495,
+      "trend": -0.0026,
       "wiki_views_7d": null
     },
     "factle": {
       "history": [
+        0.4242,
         0.4229,
         0.421,
         0.4205,
         0.4206,
         0.4191,
         0.4171,
-        0.4168,
-        0.4169
+        0.4168
       ],
-      "popularity": 0.4242,
-      "tranco_rank": 38986,
-      "trend": 0.003,
+      "popularity": 0.4236,
+      "tranco_rank": 39261,
+      "trend": 0.0014,
       "wiki_views_7d": null
     },
     "flagle": {
       "history": [
+        0.2868,
         0.2751,
         0.257,
         0.2389,
         0.2175,
         0.2068,
         0.204,
-        0.2044,
-        0.2036
+        0.2044
       ],
-      "popularity": 0.2868,
-      "tranco_rank": 161896,
-      "trend": 0.0397,
+      "popularity": 0.2874,
+      "tranco_rank": 160896,
+      "trend": 0.0229,
       "wiki_views_7d": null
     },
     "flickle": {
       "history": [
+        0.1062,
         0.1028,
         0.0963,
         0.0883,
         0.0865,
         0.0802,
         0.0749,
-        0.072,
-        0.0676
+        0.072
       ],
-      "popularity": 0.1062,
-      "tranco_rank": 1052155,
-      "trend": 0.0127,
+      "popularity": 0.1121,
+      "tranco_rank": 989432,
+      "trend": 0.0137,
       "wiki_views_7d": null
     },
     "foodguessr": {
       "history": [
+        0.2237,
         0.2241,
         0.2261,
         0.2258,
         0.2241,
         0.2183,
         0.2126,
-        0.2069,
-        0.2052
+        0.2069
       ],
-      "popularity": 0.2237,
-      "tranco_rank": 311437,
-      "trend": -0.0013,
+      "popularity": 0.221,
+      "tranco_rank": 320193,
+      "trend": -0.0039,
       "wiki_views_7d": null
     },
     "framed": {
       "history": [
+        0.3934,
         0.3931,
         0.3926,
         0.3923,
         0.3918,
         0.3889,
         0.3872,
-        0.3862,
-        0.3858
+        0.3862
       ],
-      "popularity": 0.3934,
-      "tranco_rank": 53683,
-      "trend": 0.001,
+      "popularity": 0.3927,
+      "tranco_rank": 54074,
+      "trend": -0.0002,
       "wiki_views_7d": null
     },
     "gamedle": {
       "history": [
+        0.356,
         0.3563,
         0.356,
         0.3557,
         0.3561,
         0.3569,
         0.3569,
-        0.3566,
-        0.3557
+        0.3566
       ],
-      "popularity": 0.356,
-      "tranco_rank": 79084,
-      "trend": -0.0,
+      "popularity": 0.3555,
+      "tranco_rank": 79469,
+      "trend": -0.0005,
       "wiki_views_7d": null
     },
     "geogrid": {
       "history": [
+        0.2006,
         0.2025,
         0.2022,
         0.2023,
         0.2034,
         0.2011,
         0.1984,
-        0.1975,
-        0.1977
+        0.1975
       ],
-      "popularity": 0.2006,
-      "tranco_rank": 395717,
-      "trend": -0.002,
+      "popularity": 0.1958,
+      "tranco_rank": 415707,
+      "trend": -0.0061,
       "wiki_views_7d": null
     },
     "geoguessr-daily": {
       "history": [
+        0.5374,
         0.5386,
         0.5402,
         0.5392,
         0.537,
         0.5373,
         0.5387,
-        0.5378,
-        0.5355
+        0.5378
       ],
-      "popularity": 0.5374,
-      "tranco_rank": 12070,
-      "trend": -0.0014,
+      "popularity": 0.5394,
+      "tranco_rank": 11826,
+      "trend": 0.0005,
       "wiki_views_7d": null
     },
     "globle": {
       "history": [
+        0.3929,
         0.3922,
         0.3912,
         0.3909,
         0.3902,
         0.3883,
         0.387,
-        0.3866,
-        0.3867
+        0.3866
       ],
-      "popularity": 0.3929,
-      "tranco_rank": 53918,
-      "trend": 0.0018,
+      "popularity": 0.3921,
+      "tranco_rank": 54404,
+      "trend": 0.0003,
       "wiki_views_7d": null
     },
     "guess-the-game": {
       "history": [
+        0.3716,
         0.3716,
         0.3714,
         0.3711,
         0.3712,
         0.3701,
         0.3694,
-        0.3694,
-        0.3695
+        0.3694
       ],
-      "popularity": 0.3716,
-      "tranco_rank": 67262,
-      "trend": 0.0003,
+      "popularity": 0.3712,
+      "tranco_rank": 67555,
+      "trend": -0.0002,
       "wiki_views_7d": null
     },
     "halfsies": {
       "history": [
+        0.0,
         0.0,
         0.0,
         0.0
@@ -762,34 +767,34 @@
     },
     "harmonies": {
       "history": [
+        0.1884,
         0.1879,
         0.1858,
         0.1827,
         0.182,
         0.1781,
         0.175,
-        0.1742,
-        0.1732
+        0.1742
       ],
-      "popularity": 0.1884,
-      "tranco_rank": 448834,
-      "trend": 0.0038,
+      "popularity": 0.1873,
+      "tranco_rank": 453897,
+      "trend": 0.0011,
       "wiki_views_7d": null
     },
     "heardle-decades": {
       "history": [
+        0.214,
         0.2123,
         0.2092,
         0.2083,
         0.2088,
         0.2072,
         0.2064,
-        0.2052,
-        0.2033
+        0.2052
       ],
-      "popularity": 0.214,
-      "tranco_rank": 344302,
-      "trend": 0.0043,
+      "popularity": 0.2132,
+      "tranco_rank": 347275,
+      "trend": 0.0023,
       "wiki_views_7d": null
     },
     "hexcodle": {
@@ -810,35 +815,35 @@
     },
     "immaculate-footy": {
       "history": [
+        0.5049,
         0.5022,
         0.4971,
         0.4913,
         0.4877,
         0.4878,
         0.4876,
-        0.4887,
-        0.4938
+        0.4887
       ],
-      "popularity": 0.5049,
-      "tranco_rank": 16907,
-      "trend": 0.0103,
+      "popularity": 0.505,
+      "tranco_rank": 16882,
+      "trend": 0.0061,
       "wiki_views_7d": null
     },
     "immaculate-grid": {
       "history": [
+        0.5049,
         0.5022,
         0.4971,
         0.4913,
         0.4877,
         0.4878,
         0.4876,
-        0.4887,
-        0.4938
+        0.4887
       ],
-      "popularity": 0.5049,
-      "tranco_rank": 16907,
-      "trend": 0.0103,
-      "wiki_views_7d": 106
+      "popularity": 0.505,
+      "tranco_rank": 16882,
+      "trend": 0.0061,
+      "wiki_views_7d": 56
     },
     "jumblie": {
       "history": [
@@ -858,29 +863,30 @@
     },
     "juxtastat": {
       "history": [
+        0.0488,
         0.0652,
         0.0773,
         0.08
       ],
-      "popularity": 0.0488,
-      "tranco_rank": 1906659,
-      "trend": -0.0254,
+      "popularity": 0.0438,
+      "tranco_rank": 2008430,
+      "trend": -0.024,
       "wiki_views_7d": null
     },
     "keyword": {
       "history": [
+        0.8636,
         0.8639,
         0.8648,
         0.8646,
         0.8637,
         0.8663,
         0.8699,
-        0.8721,
-        0.8733
+        0.8721
       ],
-      "popularity": 0.8636,
-      "tranco_rank": 411,
-      "trend": -0.0006,
+      "popularity": 0.8612,
+      "tranco_rank": 421,
+      "trend": -0.003,
       "wiki_views_7d": null
     },
     "kilordle": {
@@ -901,56 +907,58 @@
     },
     "kinda-hard-golf": {
       "history": [
+        0.2029,
         0.2047,
         0.2056,
         0.2071
       ],
-      "popularity": 0.2029,
-      "tranco_rank": 386305,
-      "trend": -0.0029,
+      "popularity": 0.2007,
+      "tranco_rank": 395269,
+      "trend": -0.0044,
       "wiki_views_7d": null
     },
     "krillion": {
       "history": [
+        0.6255,
         0.5783,
         0.5447,
         0.5151
       ],
-      "popularity": 0.6255,
-      "tranco_rank": 4845,
-      "trend": 0.0795,
+      "popularity": 0.6704,
+      "tranco_rank": 3043,
+      "trend": 0.1045,
       "wiki_views_7d": null
     },
     "la-palabra-del-dia": {
       "history": [
+        0.4766,
         0.4768,
         0.4762,
         0.4767,
         0.4766,
         0.4768,
         0.4764,
-        0.4771,
-        0.4772
+        0.4771
       ],
-      "popularity": 0.4766,
-      "tranco_rank": 22671,
-      "trend": 0.0,
+      "popularity": 0.4765,
+      "tranco_rank": 22678,
+      "trend": -0.0001,
       "wiki_views_7d": null
     },
     "le-mot": {
       "history": [
+        0.2718,
         0.2717,
         0.2709,
         0.2714,
         0.2717,
         0.269,
         0.2657,
-        0.2633,
-        0.2609
+        0.2633
       ],
-      "popularity": 0.2718,
-      "tranco_rank": 189277,
-      "trend": 0.0004,
+      "popularity": 0.2722,
+      "tranco_rank": 188422,
+      "trend": 0.0008,
       "wiki_views_7d": null
     },
     "lingule": {
@@ -981,7 +989,7 @@
         1.0
       ],
       "popularity": 1.0,
-      "tranco_rank": 16,
+      "tranco_rank": 17,
       "trend": 0.0,
       "wiki_views_7d": null
     },
@@ -997,24 +1005,24 @@
         1.0
       ],
       "popularity": 1.0,
-      "tranco_rank": 16,
+      "tranco_rank": 17,
       "trend": 0.0,
       "wiki_views_7d": null
     },
     "loldle": {
       "history": [
+        0.3184,
         0.3145,
         0.3171,
         0.3166,
         0.3161,
         0.3258,
         0.3385,
-        0.3554,
-        0.3695
+        0.3554
       ],
-      "popularity": 0.3184,
-      "tranco_rank": 116721,
-      "trend": 0.0023,
+      "popularity": 0.3341,
+      "tranco_rank": 99208,
+      "trend": 0.0175,
       "wiki_views_7d": null
     },
     "lyricle": {
@@ -1038,6 +1046,7 @@
         0.0,
         0.0,
         0.0,
+        0.0,
         0.0
       ],
       "popularity": 0.0,
@@ -1047,97 +1056,99 @@
     },
     "mathler": {
       "history": [
+        0.1787,
         0.1823,
         0.1834,
         0.1822,
         0.1813,
         0.1742,
         0.1659,
-        0.1612,
-        0.1551
+        0.1612
       ],
-      "popularity": 0.1787,
-      "tranco_rank": 496447,
-      "trend": -0.0036,
+      "popularity": 0.1776,
+      "tranco_rank": 502288,
+      "trend": -0.004,
       "wiki_views_7d": null
     },
     "metaflora": {
       "history": [
+        0.2416,
         0.2428,
         0.2422,
         0.2408,
         0.2375,
         0.2339,
         0.2322,
-        0.2274,
-        0.2243
+        0.2274
       ],
-      "popularity": 0.2416,
-      "tranco_rank": 258724,
-      "trend": 0.0008,
+      "popularity": 0.2415,
+      "tranco_rank": 258971,
+      "trend": -0.0004,
       "wiki_views_7d": null
     },
     "metazooa": {
       "history": [
+        0.2416,
         0.2428,
         0.2422,
         0.2408,
         0.2375,
         0.2339,
         0.2322,
-        0.2274,
-        0.2243
+        0.2274
       ],
-      "popularity": 0.2416,
-      "tranco_rank": 258724,
-      "trend": 0.0008,
+      "popularity": 0.2415,
+      "tranco_rank": 258971,
+      "trend": -0.0004,
       "wiki_views_7d": null
     },
     "minute-cryptic": {
       "history": [
+        0.3815,
         0.3805,
         0.38,
         0.3798,
         0.3795,
         0.3776,
         0.3761,
-        0.3752,
-        0.3746
+        0.3752
       ],
-      "popularity": 0.3815,
-      "tranco_rank": 60718,
-      "trend": 0.0015,
+      "popularity": 0.3824,
+      "tranco_rank": 60144,
+      "trend": 0.002,
       "wiki_views_7d": null
     },
     "more-less": {
       "history": [
+        0.3887,
         0.3888,
         0.3879,
         0.3876
       ],
-      "popularity": 0.3887,
-      "tranco_rank": 56363,
-      "trend": 0.0006,
+      "popularity": 0.3872,
+      "tranco_rank": 57224,
+      "trend": -0.001,
       "wiki_views_7d": null
     },
     "movie-grid": {
       "history": [
+        0.1676,
         0.1672,
         0.166,
         0.1653,
         0.1642,
         0.1608,
         0.1568,
-        0.1533,
-        0.1511
+        0.1533
       ],
-      "popularity": 0.1676,
-      "tranco_rank": 556762,
-      "trend": 0.0019,
+      "popularity": 0.1663,
+      "tranco_rank": 564641,
+      "trend": -0.0002,
       "wiki_views_7d": null
     },
     "movie-to-movie": {
       "history": [
+        0.0,
         0.0,
         0.0,
         0.0
@@ -1149,294 +1160,295 @@
     },
     "moviedle": {
       "history": [
+        0.1478,
         0.1476,
         0.1456,
         0.1413,
         0.1322,
         0.132,
         0.1316,
-        0.1313,
-        0.1309
+        0.1313
       ],
-      "popularity": 0.1478,
-      "tranco_rank": 683976,
-      "trend": 0.0061,
+      "popularity": 0.1467,
+      "tranco_rank": 691430,
+      "trend": 0.0011,
       "wiki_views_7d": null
     },
     "murdle": {
       "history": [
+        0.2946,
         0.2959,
         0.2966,
         0.2957,
         0.2951,
         0.2843,
         0.2668,
-        0.2461,
-        0.2237
+        0.2461
       ],
-      "popularity": 0.2946,
-      "tranco_rank": 149407,
-      "trend": -0.0012,
+      "popularity": 0.2924,
+      "tranco_rank": 152858,
+      "trend": -0.0033,
       "wiki_views_7d": null
     },
     "narutodle": {
       "history": [
+        0.2053,
         0.2043,
         0.2012,
         0.2,
         0.1999,
         0.1981,
         0.1963,
-        0.1961,
-        0.1964
+        0.1961
       ],
-      "popularity": 0.2053,
-      "tranco_rank": 376972,
-      "trend": 0.004,
+      "popularity": 0.2041,
+      "tranco_rank": 381529,
+      "trend": 0.0014,
       "wiki_views_7d": null
     },
     "nerdle": {
       "history": [
+        0.3866,
         0.3861,
         0.3853,
         0.3849,
         0.3844,
         0.3819,
         0.3822,
-        0.3812,
-        0.3778
+        0.3812
       ],
-      "popularity": 0.3866,
-      "tranco_rank": 57570,
-      "trend": 0.0014,
-      "wiki_views_7d": 159
+      "popularity": 0.3861,
+      "tranco_rank": 57900,
+      "trend": 0.0004,
+      "wiki_views_7d": 134
     },
     "numble": {
       "history": [
+        0.0601,
         0.0598,
         0.0587,
         0.0598,
         0.0602,
         0.0601,
         0.0593,
-        0.0599,
         0.0599
       ],
-      "popularity": 0.0601,
-      "tranco_rank": 1695756,
-      "trend": 0.0005,
+      "popularity": 0.0596,
+      "tranco_rank": 1705960,
+      "trend": 0.0,
       "wiki_views_7d": null
     },
     "nyt-connections": {
       "history": [
+        0.9546,
         0.9569,
         0.9592,
         0.9582,
         0.9556,
         0.954,
         0.9529,
-        0.9538,
-        0.9562
+        0.9538
       ],
-      "popularity": 0.9546,
-      "tranco_rank": 160,
-      "trend": -0.0029,
-      "wiki_views_7d": 2166
+      "popularity": 0.9513,
+      "tranco_rank": 166,
+      "trend": -0.0059,
+      "wiki_views_7d": 2036
     },
     "nyt-letter-boxed": {
       "history": [
+        0.9546,
         0.9569,
         0.9592,
         0.9582,
         0.9556,
         0.954,
         0.9529,
-        0.9538,
-        0.9562
+        0.9538
       ],
-      "popularity": 0.9546,
-      "tranco_rank": 160,
-      "trend": -0.0029,
-      "wiki_views_7d": 276
+      "popularity": 0.9513,
+      "tranco_rank": 166,
+      "trend": -0.0059,
+      "wiki_views_7d": 122
     },
     "nyt-mini-crossword": {
       "history": [
+        0.9546,
         0.9569,
         0.9592,
         0.9582,
         0.9556,
         0.954,
         0.9529,
-        0.9538,
-        0.9562
+        0.9538
       ],
-      "popularity": 0.9546,
-      "tranco_rank": 160,
-      "trend": -0.0029,
+      "popularity": 0.9513,
+      "tranco_rank": 166,
+      "trend": -0.0059,
       "wiki_views_7d": null
     },
     "nyt-pips": {
       "history": [
+        0.9546,
         0.9569,
         0.9592,
         0.9582,
         0.9556,
         0.954,
         0.9529,
-        0.9538,
-        0.9562
+        0.9538
       ],
-      "popularity": 0.9546,
-      "tranco_rank": 160,
-      "trend": -0.0029,
+      "popularity": 0.9513,
+      "tranco_rank": 166,
+      "trend": -0.0059,
       "wiki_views_7d": null
     },
     "nyt-spelling-bee": {
       "history": [
+        0.9546,
         0.9569,
         0.9592,
         0.9582,
         0.9556,
         0.954,
         0.9529,
-        0.9538,
-        0.9562
+        0.9538
       ],
-      "popularity": 0.9546,
-      "tranco_rank": 160,
-      "trend": -0.0029,
-      "wiki_views_7d": 413
+      "popularity": 0.9513,
+      "tranco_rank": 166,
+      "trend": -0.0059,
+      "wiki_views_7d": 359
     },
     "nyt-strands": {
       "history": [
+        0.9546,
         0.9569,
         0.9592,
         0.9582,
         0.9556,
         0.954,
         0.9529,
-        0.9538,
-        0.9562
+        0.9538
       ],
-      "popularity": 0.9546,
-      "tranco_rank": 160,
-      "trend": -0.0029,
-      "wiki_views_7d": 402
+      "popularity": 0.9513,
+      "tranco_rank": 166,
+      "trend": -0.0059,
+      "wiki_views_7d": 306
     },
     "nyt-sudoku": {
       "history": [
+        0.9546,
         0.9569,
         0.9592,
         0.9582,
         0.9556,
         0.954,
         0.9529,
-        0.9538,
-        0.9562
+        0.9538
       ],
-      "popularity": 0.9546,
-      "tranco_rank": 160,
-      "trend": -0.0029,
+      "popularity": 0.9513,
+      "tranco_rank": 166,
+      "trend": -0.0059,
       "wiki_views_7d": null
     },
     "nyt-tiles": {
       "history": [
+        0.9546,
         0.9569,
         0.9592,
         0.9582,
         0.9556,
         0.954,
         0.9529,
-        0.9538,
-        0.9562
+        0.9538
       ],
-      "popularity": 0.9546,
-      "tranco_rank": 160,
-      "trend": -0.0029,
+      "popularity": 0.9513,
+      "tranco_rank": 166,
+      "trend": -0.0059,
       "wiki_views_7d": null
     },
     "octordle": {
       "history": [
+        0.8183,
         0.8197,
         0.8211,
         0.8208,
         0.8204,
         0.8198,
         0.8202,
-        0.8202,
-        0.8196
+        0.8202
       ],
-      "popularity": 0.8183,
-      "tranco_rank": 657,
-      "trend": -0.0022,
+      "popularity": 0.8181,
+      "tranco_rank": 658,
+      "trend": -0.0019,
       "wiki_views_7d": null
     },
     "onepiecedle": {
       "history": [
+        0.2124,
         0.212,
         0.2104,
         0.2096,
         0.2095,
         0.2064,
         0.2022,
-        0.1999,
-        0.1994
+        0.1999
       ],
-      "popularity": 0.2124,
-      "tranco_rank": 349973,
-      "trend": 0.002,
+      "popularity": 0.2121,
+      "tranco_rank": 351197,
+      "trend": 0.001,
       "wiki_views_7d": null
     },
     "pedantle": {
       "history": [
+        0.2943,
         0.2942,
         0.2942,
         0.2933,
         0.294,
         0.2925,
         0.2914,
-        0.2904,
         0.2904
       ],
-      "popularity": 0.2943,
-      "tranco_rank": 149914,
-      "trend": 0.0004,
+      "popularity": 0.2933,
+      "tranco_rank": 151474,
+      "trend": -0.0007,
       "wiki_views_7d": null
     },
     "phoodle": {
       "history": [
+        0.1819,
         0.181,
         0.1793,
         0.1787,
         0.1771,
         0.1725,
         0.1687,
-        0.1658,
-        0.1639
+        0.1658
       ],
-      "popularity": 0.1819,
-      "tranco_rank": 480101,
-      "trend": 0.0029,
+      "popularity": 0.1803,
+      "tranco_rank": 488199,
+      "trend": 0.0001,
       "wiki_views_7d": null
     },
     "phrazle": {
       "history": [
+        0.6065,
         0.6065,
         0.6063,
         0.6062,
         0.6061,
         0.6042,
         0.6024,
-        0.6012,
-        0.6008
+        0.6012
       ],
-      "popularity": 0.6065,
-      "tranco_rank": 5898,
-      "trend": 0.0002,
+      "popularity": 0.6057,
+      "tranco_rank": 5947,
+      "trend": -0.0007,
       "wiki_views_7d": null
     },
     "pips-hints": {
       "history": [
+        0.0,
         0.0,
         0.0,
         0.0
@@ -1448,257 +1460,259 @@
     },
     "plotwords": {
       "history": [
+        0.0597,
         0.0594,
         0.0582,
         0.0593,
         0.0597,
         0.0596,
         0.0588,
-        0.0594,
         0.0594
       ],
-      "popularity": 0.0597,
-      "tranco_rank": 1703589,
-      "trend": 0.0006,
+      "popularity": 0.0591,
+      "tranco_rank": 1714422,
+      "trend": -0.0001,
       "wiki_views_7d": null
     },
     "poeltl": {
       "history": [
+        0.2496,
         0.2501,
         0.2494,
         0.2491,
         0.2475,
         0.2479,
         0.2463,
-        0.245,
-        0.2413
+        0.245
       ],
-      "popularity": 0.2496,
-      "tranco_rank": 238183,
-      "trend": 0.0006,
+      "popularity": 0.25,
+      "tranco_rank": 237103,
+      "trend": 0.0005,
       "wiki_views_7d": null
     },
     "pokedle": {
       "history": [
+        0.2088,
         0.2108,
         0.2105,
         0.2114,
         0.2136,
         0.2103,
         0.2062,
-        0.2043,
-        0.2032
+        0.2043
       ],
-      "popularity": 0.2088,
-      "tranco_rank": 363332,
-      "trend": -0.0028,
+      "popularity": 0.206,
+      "tranco_rank": 374088,
+      "trend": -0.0044,
       "wiki_views_7d": null
     },
     "pokedoku": {
       "history": [
+        0.2943,
         0.2957,
         0.2964,
         0.2961,
         0.2955,
         0.2932,
         0.2922,
-        0.2916,
-        0.2917
+        0.2916
       ],
-      "popularity": 0.2943,
-      "tranco_rank": 149777,
-      "trend": -0.0016,
+      "popularity": 0.2911,
+      "tranco_rank": 154897,
+      "trend": -0.0045,
       "wiki_views_7d": null
     },
     "primel": {
       "history": [
+        0.0319,
         0.0324,
         0.034,
         0.0302,
         0.023,
         0.0121,
         0.0,
-        0.0,
         0.0
       ],
-      "popularity": 0.0319,
-      "tranco_rank": 2271066,
-      "trend": 0.002,
+      "popularity": 0.0314,
+      "tranco_rank": 2285138,
+      "trend": -0.0007,
       "wiki_views_7d": null
     },
     "puckdoku": {
       "history": [
+        0.1233,
         0.1217,
         0.1205,
         0.1195
       ],
-      "popularity": 0.1233,
-      "tranco_rank": 881614,
-      "trend": 0.0027,
+      "popularity": 0.124,
+      "tranco_rank": 874881,
+      "trend": 0.0028,
       "wiki_views_7d": null
     },
     "puzzgrid": {
       "history": [
+        0.1454,
         0.1454,
         0.143,
         0.1303,
         0.1307,
         0.1306,
         0.1301,
-        0.1311,
-        0.1427
+        0.1311
       ],
-      "popularity": 0.1454,
-      "tranco_rank": 700666,
-      "trend": 0.0081,
+      "popularity": 0.1451,
+      "tranco_rank": 702965,
+      "trend": 0.0041,
       "wiki_views_7d": null
     },
     "puzzmo": {
       "history": [
+        0.3584,
         0.3594,
         0.3592,
         0.359,
         0.3552,
         0.3453,
         0.3363,
-        0.3313,
-        0.3227
+        0.3313
       ],
-      "popularity": 0.3584,
-      "tranco_rank": 77095,
-      "trend": 0.0002,
+      "popularity": 0.3562,
+      "tranco_rank": 78866,
+      "trend": -0.0028,
       "wiki_views_7d": null
     },
     "quordle": {
       "history": [
+        0.8183,
         0.8197,
         0.8211,
         0.8208,
         0.8204,
         0.8198,
         0.8202,
-        0.8202,
-        0.8196
+        0.8202
       ],
-      "popularity": 0.8183,
-      "tranco_rank": 657,
-      "trend": -0.0022,
-      "wiki_views_7d": 199
+      "popularity": 0.8181,
+      "tranco_rank": 658,
+      "trend": -0.0019,
+      "wiki_views_7d": 150
     },
     "rankdle": {
       "history": [
+        0.0687,
         0.0686,
         0.0664,
         0.0609,
         0.0662,
         0.066,
         0.0653,
-        0.0659,
-        0.06
+        0.0659
       ],
-      "popularity": 0.0687,
-      "tranco_rank": 1551573,
-      "trend": 0.0032,
+      "popularity": 0.0694,
+      "tranco_rank": 1540611,
+      "trend": 0.0033,
       "wiki_views_7d": null
     },
     "redactle": {
       "history": [
+        0.2374,
         0.238,
         0.2395,
         0.2389,
         0.2367,
         0.2317,
         0.2259,
-        0.219,
-        0.2148
+        0.219
       ],
-      "popularity": 0.2374,
-      "tranco_rank": 270287,
-      "trend": -0.0009,
+      "popularity": 0.2387,
+      "tranco_rank": 266533,
+      "trend": 0.0003,
       "wiki_views_7d": null
     },
     "scrandle": {
       "history": [
+        0.1809,
         0.181,
         0.1806,
         0.18,
         0.1793,
         0.1763,
         0.1732,
-        0.171,
-        0.1698
+        0.171
       ],
-      "popularity": 0.1809,
-      "tranco_rank": 485402,
-      "trend": 0.0007,
+      "popularity": 0.1788,
+      "tranco_rank": 495720,
+      "trend": -0.0018,
       "wiki_views_7d": null
     },
     "sedecordle": {
       "history": [
+        0.2779,
         0.2777,
         0.2771,
         0.2774,
         0.2768,
         0.2743,
         0.2716,
-        0.2701,
-        0.2685
+        0.2701
       ],
-      "popularity": 0.2779,
-      "tranco_rank": 177653,
-      "trend": 0.0006,
+      "popularity": 0.277,
+      "tranco_rank": 179341,
+      "trend": -0.0005,
       "wiki_views_7d": null
     },
     "semantle": {
       "history": [
+        0.206,
         0.1988,
         0.1966,
         0.1849,
         0.1771,
         0.1606,
         0.1767,
-        0.1819,
-        0.1763
+        0.1819
       ],
-      "popularity": 0.206,
-      "tranco_rank": 381914,
-      "trend": 0.0166,
-      "wiki_views_7d": 19
+      "popularity": 0.2021,
+      "tranco_rank": 389415,
+      "trend": 0.0055,
+      "wiki_views_7d": 11
     },
     "smashdle": {
       "history": [
+        0.1742,
         0.1743,
         0.1733,
         0.1722,
         0.1726,
         0.1695,
         0.1665,
-        0.1647,
-        0.1636
+        0.1647
       ],
-      "popularity": 0.1742,
-      "tranco_rank": 520165,
-      "trend": 0.0011,
+      "popularity": 0.1733,
+      "tranco_rank": 525120,
+      "trend": -0.0002,
       "wiki_views_7d": null
     },
     "songless": {
       "history": [
+        0.3887,
         0.3888,
         0.3879,
         0.3876,
         0.3878,
         0.3853,
         0.3835,
-        0.3828,
-        0.3825
+        0.3828
       ],
-      "popularity": 0.3887,
-      "tranco_rank": 56363,
-      "trend": 0.0007,
+      "popularity": 0.3872,
+      "tranco_rank": 57224,
+      "trend": -0.001,
       "wiki_views_7d": null
     },
     "spellcheck": {
       "history": [
+        0.0,
         0.0,
         0.0,
         0.0
@@ -1710,236 +1724,165 @@
     },
     "spotle": {
       "history": [
+        0.3299,
         0.3234,
         0.322,
         0.3169,
         0.3125,
         0.3095,
         0.3083,
-        0.3055,
-        0.3033
+        0.3055
       ],
-      "popularity": 0.3299,
-      "tranco_rank": 103651,
-      "trend": 0.0112,
+      "popularity": 0.3512,
+      "tranco_rank": 83132,
+      "trend": 0.0282,
       "wiki_views_7d": null
     },
     "squardle": {
       "history": [
+        0.0678,
         0.0685,
         0.0675,
         0.0683,
         0.0664,
         0.0624,
         0.0616,
-        0.0622,
-        0.0624
+        0.0622
       ],
-      "popularity": 0.0678,
-      "tranco_rank": 1566898,
-      "trend": 0.0001,
+      "popularity": 0.064,
+      "tranco_rank": 1629395,
+      "trend": -0.004,
       "wiki_views_7d": null
     },
     "squaredle": {
       "history": [
+        0.4097,
         0.4102,
         0.4091,
         0.4089,
         0.4082,
         0.4053,
         0.4028,
-        0.401,
-        0.4
+        0.401
       ],
-      "popularity": 0.4097,
-      "tranco_rank": 45331,
-      "trend": 0.0006,
+      "popularity": 0.4058,
+      "tranco_rank": 47176,
+      "trend": -0.0037,
       "wiki_views_7d": null
     },
     "statele": {
       "history": [
+        0.4408,
         0.4413,
         0.4427,
         0.4411,
         0.4403,
         0.4358,
         0.4299,
-        0.4247,
-        0.4202
+        0.4247
       ],
-      "popularity": 0.4408,
-      "tranco_rank": 32855,
-      "trend": -0.0005,
+      "popularity": 0.4389,
+      "tranco_rank": 33495,
+      "trend": -0.0026,
       "wiki_views_7d": null
     },
     "summle": {
       "history": [
+        0.0586,
         0.0582,
         0.0571,
         0.0581,
         0.0586,
         0.0585,
         0.0577,
-        0.0583,
-        0.0581
+        0.0583
       ],
-      "popularity": 0.0586,
-      "tranco_rank": 1722930,
-      "trend": 0.0006,
+      "popularity": 0.0579,
+      "tranco_rank": 1735333,
+      "trend": -0.0001,
       "wiki_views_7d": null
     },
     "sumplete": {
       "history": [
+        0.1996,
         0.2037,
         0.2035,
         0.2024,
         0.2007,
         0.1934,
         0.1845,
-        0.1813,
-        0.1804
+        0.1813
       ],
-      "popularity": 0.1996,
-      "tranco_rank": 399947,
-      "trend": -0.003,
+      "popularity": 0.1951,
+      "tranco_rank": 419028,
+      "trend": -0.0072,
       "wiki_views_7d": null
     },
     "sutom": {
       "history": [
+        0.3476,
         0.3477,
         0.3476,
         0.3474,
         0.3466,
         0.3464,
         0.346,
-        0.3454,
-        0.3449
+        0.3454
       ],
       "popularity": 0.3476,
-      "tranco_rank": 86297,
-      "trend": 0.0003,
+      "tranco_rank": 86248,
+      "trend": 0.0,
       "wiki_views_7d": null
     },
     "termo": {
       "history": [
+        0.3629,
         0.4051,
         0.4347,
         0.4551,
         0.4702,
         0.4762,
         0.4757,
-        0.4763,
-        0.4764
+        0.4763
       ],
-      "popularity": 0.3629,
-      "tranco_rank": 73610,
-      "trend": -0.0784,
-      "wiki_views_7d": 116
+      "popularity": 0.3556,
+      "tranco_rank": 80304,
+      "trend": -0.0588,
+      "wiki_views_7d": 147
     },
     "thrice": {
       "history": [
+        0.2067,
         0.2071,
         0.2056,
         0.2053,
         0.2059,
         0.2036,
         0.2008,
-        0.2001,
-        0.1992
+        0.2001
       ],
-      "popularity": 0.2067,
-      "tranco_rank": 371291,
-      "trend": 0.0007,
+      "popularity": 0.2044,
+      "tranco_rank": 380373,
+      "trend": -0.0018,
       "wiki_views_7d": null
     },
     "timeguessr": {
       "history": [
+        0.3954,
         0.394,
         0.3926,
         0.3913,
         0.3899,
         0.3856,
         0.3822,
-        0.3791,
-        0.3778
+        0.3791
       ],
-      "popularity": 0.3954,
-      "tranco_rank": 52577,
-      "trend": 0.0034,
+      "popularity": 0.3955,
+      "tranco_rank": 52510,
+      "trend": 0.0022,
       "wiki_views_7d": null
     },
     "timeturtle": {
-      "history": [],
-      "popularity": 0.0,
-      "tranco_rank": null,
-      "trend": null,
-      "wiki_views_7d": null
-    },
-    "tradle": {
-      "history": [
-        0.4618,
-        0.4602,
-        0.461,
-        0.4638,
-        0.4691,
-        0.4701,
-        0.4708,
-        0.4665
-      ],
-      "popularity": 0.4604,
-      "tranco_rank": 26805,
-      "trend": -0.0013,
-      "wiki_views_7d": null
-    },
-    "travle": {
-      "history": [
-        0.3021,
-        0.3025,
-        0.3013,
-        0.3006,
-        0.2991,
-        0.2986,
-        0.2971,
-        0.2968
-      ],
-      "popularity": 0.302,
-      "tranco_rank": 138298,
-      "trend": 0.0004,
-      "wiki_views_7d": null
-    },
-    "twofer-goofer": {
-      "history": [
-        0.8197,
-        0.8211,
-        0.8208,
-        0.8204,
-        0.8198,
-        0.8202,
-        0.8202,
-        0.8196
-      ],
-      "popularity": 0.8183,
-      "tranco_rank": 657,
-      "trend": -0.0022,
-      "wiki_views_7d": null
-    },
-    "waffle": {
-      "history": [
-        0.4088,
-        0.4077,
-        0.4074,
-        0.4061,
-        0.4022,
-        0.399,
-        0.3971,
-        0.3963
-      ],
-      "popularity": 0.4091,
-      "tranco_rank": 45625,
-      "trend": 0.0016,
-      "wiki_views_7d": null
-    },
-    "warmer-warmer": {
       "history": [
         0.0
       ],
@@ -1948,52 +1891,126 @@
       "trend": null,
       "wiki_views_7d": null
     },
+    "tradle": {
+      "history": [
+        0.4604,
+        0.4618,
+        0.4602,
+        0.461,
+        0.4638,
+        0.4691,
+        0.4701,
+        0.4708
+      ],
+      "popularity": 0.4613,
+      "tranco_rank": 26544,
+      "trend": 0.0005,
+      "wiki_views_7d": null
+    },
+    "travle": {
+      "history": [
+        0.302,
+        0.3021,
+        0.3025,
+        0.3013,
+        0.3006,
+        0.2991,
+        0.2986,
+        0.2971
+      ],
+      "popularity": 0.3004,
+      "tranco_rank": 140676,
+      "trend": -0.0016,
+      "wiki_views_7d": null
+    },
+    "twofer-goofer": {
+      "history": [
+        0.8183,
+        0.8197,
+        0.8211,
+        0.8208,
+        0.8204,
+        0.8198,
+        0.8202,
+        0.8202
+      ],
+      "popularity": 0.8181,
+      "tranco_rank": 658,
+      "trend": -0.0019,
+      "wiki_views_7d": null
+    },
+    "waffle": {
+      "history": [
+        0.4091,
+        0.4088,
+        0.4077,
+        0.4074,
+        0.4061,
+        0.4022,
+        0.399,
+        0.3971
+      ],
+      "popularity": 0.407,
+      "tranco_rank": 46598,
+      "trend": -0.0013,
+      "wiki_views_7d": null
+    },
+    "warmer-warmer": {
+      "history": [
+        0.0,
+        0.0
+      ],
+      "popularity": 0.0,
+      "tranco_rank": null,
+      "trend": 0.0,
+      "wiki_views_7d": null
+    },
     "weaver": {
       "history": [
+        0.1627,
         0.1612,
         0.1578,
         0.1546,
         0.1512,
         0.1465,
         0.1426,
-        0.1402,
-        0.1264
+        0.1402
       ],
-      "popularity": 0.1627,
-      "tranco_rank": 585996,
-      "trend": 0.0065,
+      "popularity": 0.1622,
+      "tranco_rank": 588971,
+      "trend": 0.0031,
       "wiki_views_7d": null
     },
     "weddle": {
       "history": [
+        0.1769,
         0.1776,
         0.1787,
         0.1795,
         0.1785,
         0.1666,
         0.1513,
-        0.126,
-        0.1039
+        0.126
       ],
-      "popularity": 0.1769,
-      "tranco_rank": 505810,
-      "trend": -0.0017,
+      "popularity": 0.1731,
+      "tranco_rank": 526184,
+      "trend": -0.0051,
       "wiki_views_7d": null
     },
     "whentaken": {
       "history": [
+        0.2047,
         0.2032,
         0.2013,
         0.2011,
         0.2024,
         0.2,
         0.1973,
-        0.1963,
-        0.1958
+        0.1963
       ],
-      "popularity": 0.2047,
-      "tranco_rank": 379283,
-      "trend": 0.0027,
+      "popularity": 0.2048,
+      "tranco_rank": 378679,
+      "trend": 0.0022,
       "wiki_views_7d": null
     },
     "wheredle": {
@@ -2014,34 +2031,34 @@
     },
     "wheretaken": {
       "history": [
+        0.4408,
         0.4413,
         0.4427,
         0.4411,
         0.4403,
         0.4358,
         0.4299,
-        0.4247,
-        0.4202
+        0.4247
       ],
-      "popularity": 0.4408,
-      "tranco_rank": 32855,
-      "trend": -0.0005,
+      "popularity": 0.4389,
+      "tranco_rank": 33495,
+      "trend": -0.0026,
       "wiki_views_7d": null
     },
     "woordle": {
       "history": [
+        0.1278,
         0.1274,
         0.1274,
         0.1275,
         0.1279,
         0.1278,
         0.1274,
-        0.1271,
-        0.1264
+        0.1271
       ],
-      "popularity": 0.1278,
-      "tranco_rank": 840988,
-      "trend": 0.0003,
+      "popularity": 0.1269,
+      "tranco_rank": 849206,
+      "trend": -0.0006,
       "wiki_views_7d": null
     },
     "word-peaks": {
@@ -2062,50 +2079,50 @@
     },
     "wordle": {
       "history": [
+        0.9546,
         0.9569,
         0.9592,
         0.9582,
         0.9556,
         0.954,
         0.9529,
-        0.9538,
-        0.9562
+        0.9538
       ],
-      "popularity": 0.9546,
-      "tranco_rank": 160,
-      "trend": -0.0029,
-      "wiki_views_7d": 94578
+      "popularity": 0.9513,
+      "tranco_rank": 166,
+      "trend": -0.0059,
+      "wiki_views_7d": 81286
     },
     "worldle": {
       "history": [
+        0.4461,
         0.4475,
         0.4468,
         0.446,
         0.4449,
         0.4408,
         0.4353,
-        0.4322,
-        0.4258
+        0.4322
       ],
-      "popularity": 0.4461,
-      "tranco_rank": 32855,
-      "trend": -0.0002,
-      "wiki_views_7d": 703
+      "popularity": 0.4431,
+      "tranco_rank": 33495,
+      "trend": -0.0035,
+      "wiki_views_7d": 620
     },
     "xordle": {
       "history": [
+        0.0701,
         0.0684,
         0.0663,
         0.0673,
         0.0666,
         0.0575,
         0.0567,
-        0.0573,
-        0.057
+        0.0573
       ],
-      "popularity": 0.0701,
-      "tranco_rank": 1528854,
-      "trend": 0.0029,
+      "popularity": 0.0696,
+      "tranco_rank": 1537773,
+      "trend": 0.0016,
       "wiki_views_7d": null
     }
   },
@@ -2113,59 +2130,45 @@
     "tranco": {
       "domains_requested": 113,
       "domains_resolved": 95,
-      "fetched_at": "2026-12-14T20:59:19Z",
+      "fetched_at": "2026-12-21T11:54:31Z",
       "ok": true
     },
     "wikipedia": {
-      "fetched_at": "2026-12-14T21:01:57Z",
+      "fetched_at": "2026-12-21T11:57:02Z",
       "ok": true
     }
   },
   "stale": false,
   "trending": [
     {
-      "delta": 0.0795,
+      "delta": 0.1045,
       "id": "krillion",
       "rank": 1,
       "reason": "score",
-      "score": 0.0795
+      "score": 0.1045
     },
     {
-      "delta": 0.0397,
-      "id": "flagle",
+      "delta": 0.0282,
+      "id": "spotle",
       "rank": 2,
       "reason": "score",
-      "score": 0.0397
+      "score": 0.0282
     },
     {
-      "delta": 0.0328,
+      "delta": 0.0273,
       "id": "disorderly",
       "rank": 3,
       "reason": "score",
-      "score": 0.0328
+      "score": 0.0273
     },
     {
-      "delta": 0.0286,
-      "id": "dotadle",
+      "delta": 0.0229,
+      "id": "flagle",
       "rank": 4,
       "reason": "score",
-      "score": 0.0286
-    },
-    {
-      "delta": 0.0203,
-      "id": "costcodle",
-      "rank": 5,
-      "reason": "score",
-      "score": 0.0203
-    },
-    {
-      "delta": 0.0202,
-      "id": "daily-orbs",
-      "rank": 6,
-      "reason": "score",
-      "score": 0.0202
+      "score": 0.0229
     }
   ],
-  "valid_until": "2026-12-24T21:02:03Z",
-  "week": "2026-W51"
+  "valid_until": "2026-12-31T11:57:08Z",
+  "week": "2026-W52"
 }
